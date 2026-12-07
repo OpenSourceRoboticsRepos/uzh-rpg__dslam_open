@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>ceres_catkin</name>
+  <version>0.0.1</version>
+  <description>OSRR replication stub: exports the Ubuntu system library instead of building it from source.</description>
+  <maintainer email="none@example.com">osrr</maintainer>
+  <license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <buildtool_depend>catkin_simple</buildtool_depend>
+</package>
